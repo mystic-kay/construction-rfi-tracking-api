@@ -1,4 +1,4 @@
-# RFI Tracking API
+# Construction RFI Tracking API
 
 A production-ready FastAPI application for managing construction Requests for Information (RFIs) with comprehensive features including authentication, file attachments, email notifications, and real-time metrics.
 
