@@ -396,7 +396,7 @@ MIT License - See LICENSE file for details
 
 For issues and questions:
 - Create an issue on GitHub
-- Email: support@example.com
+- Email: kennethkimken@gmail.com
 
 ## Roadmap
 
